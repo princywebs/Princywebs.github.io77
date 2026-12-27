@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="JP creates professional, responsive websites for businesses, jewellery brands, clinics and independent professionals across Tamil Nadu and India.">
+  <meta name="keywords" content="JP Website Designer, Website Designer in Tamil Nadu, Freelance Website Designer India, Business Website Design, Jewellery Website Design, Clinic Website Design">
+  <meta name="author" content="JP - Independent Website Designer">
+  <meta name="theme-color" content="#101827">
+  <meta property="og:title" content="JP | Websites That Make Your Business Stand Out">
+  <meta property="og:description" content="Professional, customised websites designed to build your brand and grow your business.">
+  <meta property="og:type" content="website">
+  <title>JP | Professional Website Designer in Tamil Nadu</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{--navy:#101827;--navy2:#172338;--gold:#c6a66b;--ivory:#f8f6f1;--ink:#252525;--muted:#697080;--line:#e7e4dc;--white:#fff;--shadow:0 18px 55px rgba(16,24,39,.10);--radius:22px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:"DM Sans",sans-serif;color:var(--ink);background:var(--ivory);line-height:1.65}
+    a{color:inherit;text-decoration:none}
+    button,input,textarea,select{font:inherit}
+    .container{width:min(1160px,calc(100% - 40px));margin:auto}
+    .eyebrow{display:inline-flex;align-items:center;gap:10px;color:#9a7844;font-size:.76rem;font-weight:700;letter-spacing:.18em;text-transform:uppercase}
+    .eyebrow:before{content:"";width:28px;height:1px;background:var(--gold)}
+    h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.12;font-weight:600}
+    h1{font-size:clamp(2.8rem,6.5vw,5.6rem);letter-spacing:-.045em}
+    h2{font-size:clamp(2.15rem,4vw,3.55rem);letter-spacing:-.035em}
+    h3{font-size:1.45rem}
+    p{color:var(--muted)}
+    .section{padding:105px 0}
+    .section-head{max-width:690px;margin-bottom:46px}
+    .section-head h2{margin:15px 0}
+    .section-head p{font-size:1.02rem;max-width:620px}
+    .btn{display:inline-flex;justify-content:center;align-items:center;gap:10px;padding:14px 21px;border:1px solid transparent;border-radius:999px;font-weight:700;font-size:.9rem;transition:.25s;cursor:pointer}
+    .btn-gold{background:var(--gold);color:var(--navy)}
+    .btn-gold:hover{background:#d7bb88;transform:translateY(-2px)}
+    .btn-light{background:var(--white);color:var(--navy);border-color:var(--line)}
+    .btn-light:hover{border-color:var(--gold);transform:translateY(-2px)}
+    .btn-outline{border-color:rgba(255,255,255,.35);color:#fff}
+    .btn-outline:hover{background:#fff;color:var(--navy)}
+    .site-header{height:82px;position:sticky;top:0;z-index:50;background:rgba(16,24,39,.96);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.08)}
+    .nav{height:100%;display:flex;align-items:center;justify-content:space-between}
+    .logo{font-family:"Playfair Display",serif;color:var(--gold);font-size:2rem;font-weight:700;letter-spacing:-.08em}
+    .logo span{color:#fff}
+    .nav-links{display:flex;align-items:center;gap:28px;color:#e8eaf0;font-size:.86rem}
+    .nav-links a{transition:.2s}.nav-links a:hover{color:var(--gold)}
+    .nav-cta{padding:10px 17px;background:var(--gold);border-radius:999px;color:var(--navy)!important;font-weight:700}
+    .menu-btn{display:none;background:none;border:0;color:#fff;font-size:1.6rem}
+    .hero{position:relative;overflow:hidden;background:radial-gradient(circle at 78% 45%,#263650 0,transparent 34%),linear-gradient(120deg,#101827,#111c2e 65%,#1b2940);color:#fff;padding:100px 0 105px}
+    .hero:after{content:"JP";position:absolute;right:4%;bottom:-145px;font-family:"Playfair Display",serif;font-size:34rem;line-height:1;color:rgba(255,255,255,.025);pointer-events:none}
+    .hero-grid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:55px;align-items:center}
+    .hero .eyebrow{color:var(--gold)}
+    .hero h1{max-width:720px;margin:23px 0}
+    .hero h1 em{font-style:normal;color:var(--gold)}
+    .hero-copy{max-width:590px;color:#c5ccda;font-size:1.08rem}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:13px;margin-top:31px}
+    .hero-note{margin-top:27px;color:#aeb8c9;font-size:.82rem}
+    .hero-note strong{color:#fff;font-weight:600}
+    .hero-visual{position:relative;min-height:420px;display:grid;place-items:center}
+    .browser{width:min(100%,490px);background:#f8f6f1;border-radius:17px;overflow:hidden;box-shadow:0 35px 90px rgba(0,0,0,.35);transform:rotate(2deg)}
+    .browser-top{height:37px;background:#e9e7e1;display:flex;align-items:center;gap:6px;padding:0 14px}
+    .browser-top i{width:7px;height:7px;border-radius:50%;background:#c4bfb5}
+    .browser-body{padding:26px;color:var(--navy)}
+    .mock-nav{display:flex;justify-content:space-between;align-items:center;font-size:.65rem;font-weight:700;letter-spacing:.08em}
+    .mock-logo{font-family:"Playfair Display",serif;font-size:1.1rem;color:#9a7844}
+    .mock-hero{margin-top:35px;display:grid;grid-template-columns:1fr .8fr;gap:12px;align-items:center}
+    .mock-hero h3{font-size:1.8rem;line-height:1.08}
+    .mock-hero p{font-size:.62rem;margin:10px 0}
+    .mock-pill{display:inline-block;background:var(--gold);padding:7px 11px;border-radius:20px;font-size:.57rem;font-weight:700}
+    .mock-art{height:180px;border-radius:90px 90px 12px 12px;background:linear-gradient(145deg,#d7c6a5,#92734b 52%,#26364b);position:relative;overflow:hidden}
+    .mock-art:before{content:"";position:absolute;width:105px;height:105px;border:2px solid rgba(255,255,255,.8);border-radius:50%;top:30px;left:50%;transform:translateX(-50%)}
+    .mock-art:after{content:"✦";position:absolute;color:#fff;font-size:2rem;top:64px;left:48%}
+    .mock-bottom{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:19px}
+    .mock-bottom span{height:45px;border-radius:6px;background:#e8e3d9}
+    .float-tag{position:absolute;background:#fff;color:var(--navy);padding:13px 17px;border-radius:12px;box-shadow:var(--shadow);font-size:.8rem;font-weight:700}
+    .float-tag small{display:block;color:var(--muted);font-size:.67rem;font-weight:500}
+    .tag-one{left:-5px;bottom:38px}.tag-two{right:-5px;top:35px}
+    .trust-strip{background:#fff;border-bottom:1px solid var(--line)}
+    .trust-grid{display:grid;grid-template-columns:repeat(4,1fr);padding:24px 0;gap:20px}
+    .trust-item{display:flex;align-items:center;justify-content:center;gap:10px;color:#4d5666;font-size:.84rem;font-weight:600}
+    .trust-item b{color:#a17e48;font-size:1.1rem}
+    .about-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:75px;align-items:center}
+    .about-card{background:var(--navy);color:#fff;padding:38px;border-radius:var(--radius);min-height:370px;display:flex;flex-direction:column;justify-content:space-between;position:relative;overflow:hidden}
+    .about-card:after{content:"JP";position:absolute;right:-10px;bottom:-65px;font-family:"Playfair Display",serif;font-size:16rem;color:rgba(255,255,255,.06)}
+    .about-card .monogram{font-family:"Playfair Display",serif;font-size:6rem;color:var(--gold);line-height:1}
+    .about-card p{color:#c4ccda;max-width:250px}
+    .about-copy h2{margin:15px 0 20px}.about-copy p{margin-bottom:15px}
+    .skill-list{display:flex;flex-wrap:wrap;gap:10px;margin-top:25px}
+    .skill-list span{padding:9px 13px;border:1px solid #ddd8ce;border-radius:30px;font-size:.8rem;color:#49505b;background:#fff}
+    .portfolio{background:#fff}
+    .project-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+    .project-card{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:#fff;transition:.3s}
+    .project-card:hover{transform:translateY(-6px);box-shadow:var(--shadow)}
+    .project-preview{height:270px;padding:25px;background:linear-gradient(135deg,#f1e8d8,#d8c4a0);display:flex;align-items:center;justify-content:center;overflow:hidden}
+    .project-preview.clinic{background:linear-gradient(135deg,#dce9e7,#b7d1cb)}
+    .preview-window{width:88%;height:215px;background:#fff;border-radius:9px;box-shadow:0 15px 35px rgba(0,0,0,.14);padding:16px;overflow:hidden}
+    .preview-head{display:flex;justify-content:space-between;align-items:center;font-size:.55rem;font-weight:700;color:#59472d;border-bottom:1px solid #eee;padding-bottom:10px}
+    .preview-brand{font-family:"Playfair Display",serif;font-size:1rem}
+    .preview-main{display:grid;grid-template-columns:1fr .8fr;gap:12px;align-items:center;padding-top:18px}
+    .preview-main h4{font-family:"Playfair Display",serif;font-size:1.35rem;line-height:1.1;color:#403323}
+    .preview-main p{font-size:.55rem;margin:8px 0}
+    .preview-image{height:125px;border-radius:5px;background:linear-gradient(145deg,#d9c39c,#886b43,#eee0c5)}
+    .clinic .preview-brand{color:#34766d}
+    .clinic .preview-main h4{color:#225c57}
+    .clinic .preview-image{background:linear-gradient(145deg,#b5d7ce,#4d9488,#e8f2ef)}
+    .project-content{padding:27px}
+    .project-meta{font-size:.72rem;color:#9a7844;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+    .project-content h3{margin:10px 0}
+    .project-content p{font-size:.92rem}
+    .project-tags{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0 22px}
+    .project-tags span{font-size:.72rem;padding:6px 10px;border-radius:20px;background:#f3f1eb;color:#5d6370}
+    .project-actions{display:flex;gap:10px;flex-wrap:wrap}
+    .text-link{font-size:.87rem;font-weight:700;color:#89683b}
+    .text-link:hover{text-decoration:underline}
+    .demo-note{font-size:.76rem;color:#858b95;margin-top:15px}
+    .services-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+    .service-card{background:#fff;border:1px solid var(--line);border-radius:17px;padding:25px 22px;min-height:205px;transition:.25s}
+    .service-card:hover{border-color:var(--gold);transform:translateY(-4px)}
+    .service-icon{width:42px;height:42px;border-radius:12px;background:#f4eee3;color:#947343;display:grid;place-items:center;font-size:1.2rem;margin-bottom:20px}
+    .service-card h3{font-family:"DM Sans",sans-serif;font-size:1rem;font-weight:700;margin-bottom:9px}
+    .service-card p{font-size:.82rem}
+    .pricing{background:var(--navy);color:#fff}
+    .pricing .section-head p{color:#b9c2d0}
+    .pricing .eyebrow{color:var(--gold)}
+    .price-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}
+    .price-card{background:#fff;color:var(--ink);border-radius:var(--radius);padding:34px;position:relative;border:1px solid transparent}
+    .price-card.featured{border:2px solid var(--gold);transform:translateY(-8px)}
+    .popular{position:absolute;top:0;right:25px;background:var(--gold);color:var(--navy);padding:8px 14px;border-radius:0 0 10px 10px;font-size:.68rem;font-weight:800;letter-spacing:.08em}
+    .price-label{font-size:.76rem;letter-spacing:.13em;font-weight:800;color:#92703e}
+    .price{font-family:"Playfair Display",serif;font-size:3.1rem;color:var(--navy);margin:12px 0 4px}
+    .price small{font-family:"DM Sans",sans-serif;font-size:.85rem;color:var(--muted)}
+    .price-desc{font-size:.88rem;min-height:48px}
+    .feature-list{list-style:none;margin:25px 0 27px;display:grid;gap:12px}
+    .feature-list li{font-size:.87rem;color:#505866;display:flex;gap:10px}
+    .feature-list li:before{content:"✓";color:#987443;font-weight:800}
+    .price-card .btn{width:100%}
+    .price-note{margin-top:24px;color:#aeb8c9;font-size:.78rem;text-align:center}
+    .why-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .why-card{padding:25px 0;border-top:1px solid #d9d5cc}
+    .why-card b{display:block;font-family:"Playfair Display",serif;font-size:1.5rem;color:#9a7844;margin-bottom:10px}
+    .why-card h3{font-family:"DM Sans",sans-serif;font-size:1rem;font-weight:700;margin-bottom:8px}
+    .why-card p{font-size:.87rem}
+    .process{background:#f0eee8}
+    .process-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+    .process-card{background:#fff;padding:25px;border-radius:17px}
+    .process-number{font-family:"Playfair Display",serif;font-size:2.4rem;color:#c5a574}
+    .process-card h3{font-family:"DM Sans",sans-serif;font-size:1rem;font-weight:700;margin:10px 0}
+    .process-card p{font-size:.84rem}
+    .faq-list{max-width:850px;display:grid;gap:12px}
+    details{background:#fff;border:1px solid var(--line);border-radius:13px;padding:18px 21px}
+    summary{cursor:pointer;font-weight:700;color:#303847;list-style:none;display:flex;justify-content:space-between;gap:15px}
+    summary:after{content:"+";color:#987443;font-size:1.25rem}
+    details[open] summary:after{content:"−"}
+    details p{font-size:.88rem;margin-top:13px}
+    .contact{background:var(--navy);color:#fff}
+    .contact .section-head p{color:#b9c2d0}
+    .contact .eyebrow{color:var(--gold)}
+    .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;align-items:start}
+    .contact-info h2{margin:15px 0 18px}
+    .contact-info>p{color:#b9c2d0;margin-bottom:28px}
+    .contact-detail{padding:16px 0;border-top:1px solid rgba(255,255,255,.13)}
+    .contact-detail small{display:block;color:#9da9bb;font-size:.72rem;text-transform:uppercase;letter-spacing:.12em;margin-bottom:4px}
+    .contact-detail a{color:#fff;font-weight:600;overflow-wrap:anywhere}
+    .contact-detail a:hover{color:var(--gold)}
+    .contact-form{background:#fff;color:var(--ink);border-radius:var(--radius);padding:30px}
+    .contact-form h3{margin-bottom:7px}
+    .contact-form>p{font-size:.84rem;margin-bottom:22px}
+    .form-grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
+    .field{display:grid;gap:6px}
+    .field.full{grid-column:1/-1}
+    label{font-size:.78rem;font-weight:700;color:#4c5360}
+    input,select,textarea{width:100%;padding:12px 13px;border:1px solid #dededb;border-radius:9px;background:#fff;color:#202633;outline:none}
+    input:focus,select:focus,textarea:focus{border-color:#b28d55;box-shadow:0 0 0 3px rgba(198,166,107,.15)}
+    textarea{min-height:105px;resize:vertical}
+    .contact-form .btn{width:100%;margin-top:17px}
+    .form-hint{font-size:.72rem;color:#828894;margin-top:10px}
+    .footer{background:#0b111c;color:#fff;padding:28px 0}
+    .footer-inner{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+    .footer p{font-size:.78rem;color:#9da7b6}
+    .footer-links{display:flex;gap:17px;flex-wrap:wrap;font-size:.78rem;color:#cbd1dc}
+    .footer-links a:hover{color:var(--gold)}
+    .whatsapp-float{position:fixed;right:22px;bottom:22px;z-index:40;background:#1fae62;color:#fff;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;font-size:1.5rem;box-shadow:0 8px 25px rgba(0,0,0,.2);transition:.2s}
+    .whatsapp-float:hover{transform:translateY(-4px)}
+    .reveal{opacity:0;transform:translateY(18px);transition:opacity .65s,transform .65s}
+    .reveal.visible{opacity:1;transform:none}
+    @media(max-width:900px){.hero-grid,.about-grid,.contact-grid{grid-template-columns:1fr}.hero-visual{min-height:360px;max-width:600px;width:100%;margin:15px auto 0}.services-grid{grid-template-columns:repeat(2,1fr)}.process-grid{grid-template-columns:repeat(2,1fr)}.trust-grid{grid-template-columns:repeat(2,1fr)}.about-grid{gap:35px}.contact-grid{gap:30px}}
+    @media(max-width:680px){.container{width:min(100% - 30px,560px)}.section{padding:75px 0}.site-header{height:70px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:70px;left:0;right:0;background:var(--navy);padding:20px 25px 25px;flex-direction:column;align-items:stretch;gap:17px;border-top:1px solid rgba(255,255,255,.1)}.nav-links.open{display:flex}.nav-cta{text-align:center}.hero{padding:75px 0 65px}.hero-grid{gap:25px}.hero-visual{min-height:290px}.browser{width:95%}.browser-body{padding:17px}.mock-hero{margin-top:22px}.mock-art{height:140px}.mock-hero h3{font-size:1.35rem}.float-tag{font-size:.7rem;padding:10px 12px}.tag-one{left:0;bottom:8px}.tag-two{right:0;top:0}.trust-grid{gap:14px;padding:20px 0}.trust-item{justify-content:flex-start;font-size:.76rem}.about-card{min-height:300px;padding:28px}.project-grid,.price-grid{grid-template-columns:1fr}.project-preview{height:235px}.price-card.featured{transform:none}.services-grid{grid-template-columns:1fr 1fr;gap:10px}.service-card{padding:19px 15px;min-height:190px}.why-grid{grid-template-columns:1fr 1fr;gap:15px}.process-grid{grid-template-columns:1fr 1fr;gap:10px}.process-card{padding:19px}.form-grid{grid-template-columns:1fr}.field.full{grid-column:auto}.contact-form{padding:22px}.footer-inner{align-items:flex-start;flex-direction:column}.footer-links{gap:13px}}
+    @media(max-width:390px){.services-grid,.process-grid,.why-grid{grid-template-columns:1fr}.hero-actions .btn{width:100%}.price{font-size:2.7rem}}
+    @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.reveal{opacity:1;transform:none;transition:none}*{animation:none!important;transition:none!important}}
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"ProfessionalService",
+    "name":"JP - Independent Website Designer",
+    "description":"Professional customised website design for businesses, jewellery brands, clinics and professionals.",
+    "areaServed":{"@type":"AdministrativeArea","name":"Tamil Nadu, India"},
+    "email":["princyswimmer@gmail.com","djainish95@gmail.com"],
+    "telephone":["+919345499824","+918591190092"],
+    "priceRange":"₹8,500 - ₹12,000"
+  }
+  </script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav">
+      <a class="logo" href="#home" aria-label="JP home">JP<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <nav class="nav-links" id="navLinks" aria-label="Main navigation">
+        <a href="#home">Home</a><a href="#about">About</a><a href="#work">Portfolio</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#contact" class="nav-cta">Start a Project ↗</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">Independent Website Designer</span>
+          <h1>Websites that make your business <em>stand out.</em></h1>
+          <p class="hero-copy">Professional, modern and customised websites designed to strengthen your brand, build customer trust and move your business forward.</p>
+          <div class="hero-actions">
+            <a class="btn btn-gold" href="#work">Explore My Work <span>↗</span></a>
+            <a class="btn btn-outline" href="#contact">Discuss Your Website</a>
+          </div>
+          <p class="hero-note"><strong>Thoughtful design. Responsive development. Clear communication.</strong><br>Creating digital experiences for growing businesses.</p>
+        </div>
+        <div class="hero-visual" aria-label="Illustrative website design preview">
+          <div class="browser">
+            <div class="browser-top"><i></i><i></i><i></i></div>
+            <div class="browser-body">
+              <div class="mock-nav"><span class="mock-logo">Maison & Co.</span><span>HOME　 COLLECTION　 ABOUT　 CONTACT</span></div>
+              <div class="mock-hero"><div><h3>Designed to be remembered.</h3><p>A considered digital experience for distinctive brands.</p><span class="mock-pill">DISCOVER MORE ↗</span></div><div class="mock-art"></div></div>
+              <div class="mock-bottom"><span></span><span></span><span></span></div>
+            </div>
+          </div>
+          <div class="float-tag tag-one">✦ Custom design<small>Made for your business</small></div>
+          <div class="float-tag tag-two">↗ Responsive<small>Across screen sizes</small></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item"><b>✦</b> Customised Design</div><div class="trust-item"><b>▣</b> Mobile Responsive</div><div class="trust-item"><b>↗</b> Business-Focused</div><div class="trust-item"><b>◎</b> Direct Enquiries</div>
+      </div>
+    </div>
+
+    <section class="section" id="about">
+      <div class="container about-grid reveal">
+        <div class="about-card"><div class="monogram">JP.</div><div><span class="eyebrow">The designer behind the work</span><p>Creative thinking, purposeful design and practical website solutions for businesses ready to build their online presence.</p></div></div>
+        <div class="about-copy">
+          <span class="eyebrow">About JP</span>
+          <h2>A creative approach to professional website design.</h2>
+          <p>I'm JP, an independent website designer focused on creating modern, responsive and visually engaging websites for businesses and professionals.</p>
+          <p>My approach combines clear layouts, thoughtful user experiences and functional development. Every project is shaped around the business, its audience and its goals.</p>
+          <p>From a first online presence to a refreshed business website, I aim to make the experience straightforward, collaborative and tailored to your requirements.</p>
+          <div class="skill-list"><span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Responsive Design</span><span>UI/UX Design</span><span>Website Customisation</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section portfolio" id="work">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Selected work</span><h2>Design concepts built around real business needs.</h2><p>Explore website demonstrations that show my approach to presenting brands, services and customer information online.</p></div>
+        <div class="project-grid">
+          <article class="project-card reveal">
+            <div class="project-preview"><div class="preview-window"><div class="preview-head"><span class="preview-brand">[Brand Name] Jewellers</span><span>HOME　 COLLECTIONS　 ABOUT</span></div><div class="preview-main"><div><h4>Timeless elegance.<br>Beautifully presented.</h4><p>Discover jewellery for every special moment.</p><span class="mock-pill">EXPLORE COLLECTION</span></div><div class="preview-image"></div></div></div></div>
+            <div class="project-content"><span class="project-meta">Project 01 · Jewellery</span><h3>[Brand Name] Jewellers</h3><p>A premium jewellery website concept designed to showcase gold, diamond and traditional collections through an elegant, brand-focused experience.</p><div class="project-tags"><span>Product Gallery</span><span>Luxury Styling</span><span>Responsive Layout</span><span>Enquiry Flow</span></div><div class="project-actions"><a class="btn btn-gold" href="https://jainishwebs.github.io/jewelrysample/" target="_blank" rel="noopener noreferrer">View Jewellery Demo ↗</a></div><p class="demo-note">Portfolio demonstration concept.</p></div>
+          </article>
+          <article class="project-card reveal">
+            <div class="project-preview clinic"><div class="preview-window"><div class="preview-head"><span class="preview-brand">DHAVAM Clinic</span><span>HOME　 SERVICES　 CONTACT</span></div><div class="preview-main"><div><h4>Care that puts people first.</h4><p>Clear information and accessible clinic enquiries.</p><span class="mock-pill" style="background:#b7d1cb;color:#174c46">CONTACT CLINIC</span></div><div class="preview-image"></div></div></div></div>
+            <div class="project-content"><span class="project-meta">Project 02 · Healthcare</span><h3>DHAVAM Clinic</h3><p>A clinic website demonstration designed to present services, essential clinic information and patient enquiries in a clear, accessible format.</p><div class="project-tags"><span>Clinic Information</span><span>English & Tamil</span><span>Service Sections</span><span>Responsive Layout</span></div><div class="project-actions"><a class="btn btn-gold" href="https://jainishwebs.github.io/WebSampleDesign/" target="_blank" rel="noopener noreferrer">View Clinic Demo ↗</a></div><p class="demo-note">Live website demonstration.</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">What I do</span><h2>Website solutions for your business.</h2><p>Practical, customised website services to help your business communicate clearly and make a strong first impression online.</p></div>
+        <div class="services-grid">
+          <article class="service-card reveal"><div class="service-icon">▤</div><h3>Business Websites</h3><p>Professional websites that introduce your business, services and contact details.</p></article>
+          <article class="service-card reveal"><div class="service-icon">✧</div><h3>Jewellery Websites</h3><p>Elegant digital showcases for jewellery collections, brand identity and enquiries.</p></article>
+          <article class="service-card reveal"><div class="service-icon">＋</div><h3>Clinic Websites</h3><p>Clear healthcare websites for clinic information, services and patient enquiries.</p></article>
+          <article class="service-card reveal"><div class="service-icon">◫</div><h3>Portfolio Websites</h3><p>Personal websites that present your work, expertise and professional profile.</p></article>
+          <article class="service-card reveal"><div class="service-icon">↗</div><h3>Landing Pages</h3><p>Focused pages for a product, service, campaign or specific business goal.</p></article>
+          <article class="service-card reveal"><div class="service-icon">⌘</div><h3>Custom Development</h3><p>Website layouts and features tailored to your requirements and content.</p></article>
+          <article class="service-card reveal"><div class="service-icon">▣</div><h3>Responsive Design</h3><p>Layouts designed to work smoothly across mobile, tablet and desktop screens.</p></article>
+          <article class="service-card reveal"><div class="service-icon">⟳</div><h3>Website Redesign</h3><p>A refreshed look and improved structure for an existing business website.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pricing" id="pricing">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Clear starting packages</span><h2>Choose the right fit for your business.</h2><p>Transparent starting packages for common website requirements. Final scope and quotation are confirmed after discussing your project.</p></div>
+        <div class="price-grid">
+          <article class="price-card reveal">
+            <span class="price-label">PACKAGE 01 · STANDARD</span><div class="price">₹8,500 <small>/ starting price</small></div><p class="price-desc">A professional online presence for small businesses and independent professionals.</p>
+            <ul class="feature-list"><li>Custom website design</li><li>Up to 5 agreed pages or sections</li><li>Mobile-responsive layout</li><li>About and Services sections</li><li>Contact section and enquiry form</li><li>WhatsApp enquiry integration</li><li>Basic on-page SEO setup</li><li>Social media links</li><li>Basic publishing assistance</li></ul>
+            <a class="btn btn-light" href="#" onclick="selectPackage(event,'Standard Website','₹8,500')">Enquire About Standard ↗</a>
+          </article>
+          <article class="price-card featured reveal">
+            <span class="popular">MOST POPULAR</span><span class="price-label">PACKAGE 02 · PREMIUM</span><div class="price">₹12,000 <small>/ starting price</small></div><p class="price-desc">A more customised website experience for businesses seeking richer presentation and functionality.</p>
+            <ul class="feature-list"><li>Premium customised website design</li><li>Up to 8 agreed pages or sections</li><li>Enhanced UI/UX design</li><li>Custom colours and typography</li><li>Mobile, tablet and desktop layouts</li><li>Advanced service presentation</li><li>Portfolio or product gallery</li><li>WhatsApp enquiry integration</li><li>Contact form and social integration</li><li>Basic on-page SEO setup</li><li>Enhanced animations and interactions</li><li>Publishing assistance</li></ul>
+            <a class="btn btn-gold" href="#" onclick="selectPackage(event,'Premium Business Website','₹12,000')">Enquire About Premium ↗</a>
+          </article>
+        </div>
+        <p class="price-note">Final pricing depends on the agreed scope, content and features. Domain registration, hosting and third-party services are charged separately unless specifically included in your quotation. E-commerce, payment gateways and advanced integrations may require a separate quote.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">The JP approach</span><h2>Good design should work as well as it looks.</h2><p>Every design decision should make your business easier to understand, navigate and contact.</p></div>
+        <div class="why-grid">
+          <div class="why-card reveal"><b>01</b><h3>Designed around your brand</h3><p>Colours, layout and content are selected to reflect your business identity and audience.</p></div>
+          <div class="why-card reveal"><b>02</b><h3>Built for every screen</h3><p>Responsive layouts help visitors browse your website on phones, tablets and desktops.</p></div>
+          <div class="why-card reveal"><b>03</b><h3>Clear customer journeys</h3><p>Useful page structure and visible contact options make it easier for visitors to take the next step.</p></div>
+          <div class="why-card reveal"><b>04</b><h3>Direct communication</h3><p>Discuss requirements and updates directly throughout the project.</p></div>
+          <div class="why-card reveal"><b>05</b><h3>Modern development</h3><p>Built with HTML, CSS and JavaScript according to the agreed project scope.</p></div>
+          <div class="why-card reveal"><b>06</b><h3>Clear project scope</h3><p>Features, timelines, pricing and deliverables are discussed before development begins.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section process">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">How it works</span><h2>From first conversation to website launch.</h2><p>A straightforward process keeps your project organised at every stage.</p></div>
+        <div class="process-grid">
+          <article class="process-card reveal"><div class="process-number">01</div><h3>Discovery</h3><p>Understand your business, audience, goals and website requirements.</p></article>
+          <article class="process-card reveal"><div class="process-number">02</div><h3>Design</h3><p>Plan the structure, visual direction, colours and content presentation.</p></article>
+          <article class="process-card reveal"><div class="process-number">03</div><h3>Development</h3><p>Build the agreed pages and features, then review the website across screen sizes.</p></article>
+          <article class="process-card reveal"><div class="process-number">04</div><h3>Delivery</h3><p>Complete final checks and assist with publishing according to the project scope.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head reveal"><span class="eyebrow">Helpful information</span><h2>Frequently asked questions.</h2><p>Have a different question? Send an enquiry and share what you have in mind.</p></div>
+        <div class="faq-list reveal">
+          <details><summary>How much does a website cost?</summary><p>Packages start at ₹8,500 for Standard and ₹12,000 for Premium. The final quotation depends on the pages, content and features required.</p></details>
+          <details><summary>How long does website development take?</summary><p>Timelines depend on the project scope and how quickly content, images and feedback are provided. A delivery schedule will be discussed before work begins.</p></details>
+          <details><summary>Will my website work on mobile phones?</summary><p>Yes. Responsive layouts are included so the website can adapt to mobile, tablet and desktop screen sizes.</p></details>
+          <details><summary>Can I customise the colours and layout?</summary><p>Yes. The visual direction can be tailored to your brand, preferences and target audience.</p></details>
+          <details><summary>Can customers contact my business through WhatsApp?</summary><p>Yes. WhatsApp enquiry links can be added so visitors can start a conversation with your business.</p></details>
+          <details><summary>Is domain registration and hosting included?</summary><p>Domain, hosting and third-party service charges are separate unless they are specifically listed in your project quotation.</p></details>
+          <details><summary>Can I request additional features?</summary><p>Yes. Share your requirements during the discussion. Features outside the agreed package may need additional time and a separate quotation.</p></details>
+          <details><summary>How do I start a project?</summary><p>Use the enquiry form or WhatsApp button below. Share your business type, goals and preferred package to begin the discussion.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="eyebrow">Start a conversation</span>
+          <h2>Let's build your business online.</h2>
+          <p>Have a website idea or need a professional online presence? Share a few details about your business. I'll get back to you to discuss the next steps.</p>
+          <div class="contact-detail"><small>WhatsApp · Primary</small><a href="https://wa.me/919345499824" target="_blank" rel="noopener noreferrer">+91 93454 99824</a></div>
+          <div class="contact-detail"><small>Additional contact</small><a href="https://wa.me/918591190092" target="_blank" rel="noopener noreferrer">+91 85911 90092</a></div>
+          <div class="contact-detail"><small>Email</small><a href="mailto:princyswimmer@gmail.com">princyswimmer@gmail.com</a></div>
+          <div class="contact-detail"><small>Additional email</small><a href="mailto:djainish95@gmail.com">djainish95@gmail.com</a></div>
+          <div class="hero-actions"><a class="btn btn-gold" href="https://wa.me/919345499824?text=Hello%20JP%2C%20I%20am%20interested%20in%20a%20website%20for%20my%20business." target="_blank" rel="noopener noreferrer">WhatsApp Enquiry ↗</a></div>
+        </div>
+        <form class="contact-form reveal" id="enquiryForm">
+          <h3>Tell me about your project.</h3><p>Complete this short form to prepare an enquiry in WhatsApp.</p>
+          <div class="form-grid">
+            <div class="field"><label for="name">Your name *</label><input id="name" name="name" required placeholder="Enter your name"></div>
+            <div class="field"><label for="business">Business name</label><input id="business" name="business" placeholder="Your business name"></div>
+            <div class="field"><label for="category">Business category *</label><select id="category" name="category" required><option value="">Select category</option><option>Jewellery</option><option>Clinic / Healthcare</option><option>Retail / Shopping</option><option>Food / Hospitality</option><option>Professional Services</option><option>Personal Portfolio</option><option>Other</option></select></div>
+            <div class="field"><label for="package">Preferred package *</label><select id="package" name="package" required><option value="">Select package</option><option>Standard Website – ₹8,500</option><option>Premium Website – ₹12,000</option><option>Custom quotation</option></select></div>
+            <div class="field full"><label for="type">Website type</label><input id="type" name="type" placeholder="e.g. Business website, product catalogue"></div>
+            <div class="field full"><label for="requirements">Project requirements</label><textarea id="requirements" name="requirements" placeholder="Briefly describe the website you need..."></textarea></div>
+            <div class="field full"><label for="customerPhone">Your WhatsApp number</label><input id="customerPhone" name="customerPhone" inputmode="tel" placeholder="Include country code if possible"></div>
+          </div>
+          <button class="btn btn-gold" type="submit">Prepare WhatsApp Enquiry ↗</button>
+          <p class="form-hint">Your details are placed into a WhatsApp message. This website does not store form submissions.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><a class="logo" href="#home">JP<span>.</span></a><p>Creating professional digital experiences for growing businesses.</p><p>© <span id="year">2026</span> JP. All Rights Reserved.</p></div>
+      <nav class="footer-links" aria-label="Footer navigation"><a href="#home">Home</a><a href="#about">About</a><a href="#work">Portfolio</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="#contact">Contact</a></nav>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float" href="https://wa.me/919345499824?text=Hello%20JP%2C%20I%20would%20like%20to%20enquire%20about%20a%20website." target="_blank" rel="noopener noreferrer" aria-label="Chat with JP on WhatsApp">✆</a>
+
+  <script>
+    const PRIMARY_WHATSAPP = "919345499824";
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(open));
+      menuBtn.textContent = open ? "×" : "☰";
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded","false");
+      menuBtn.textContent = "☰";
+    }));
+    function openWhatsApp(message) {
+      window.open("https://wa.me/" + PRIMARY_WHATSAPP + "?text=" + encodeURIComponent(message), "_blank", "noopener,noreferrer");
+    }
+    function selectPackage(event, packageName, price) {
+      event.preventDefault();
+      openWhatsApp("Hello JP, I am interested in the " + packageName + " package (" + price + "). Please share the details and next steps.");
+    }
+    document.getElementById("enquiryForm").addEventListener("submit", function(event) {
+      event.preventDefault();
+      const data = new FormData(this);
+      const name = (data.get("name") || "").trim();
+      const business = (data.get("business") || "").trim();
+      const category = (data.get("category") || "").trim();
+      const selectedPackage = (data.get("package") || "").trim();
+      const type = (data.get("type") || "").trim();
+      const requirements = (data.get("requirements") || "").trim();
+      const phone = (data.get("customerPhone") || "").trim();
+      if (!name || !category || !selectedPackage) {
+        alert("Please complete your name, business category and preferred package.");
+        return;
+      }
+      const message = [
+        "Hello JP, I would like to enquire about a website.",
+        "",
+        "Name: " + name,
+        "Business name: " + (business || "Not provided"),
+        "Business category: " + category,
+        "Preferred package: " + selectedPackage,
+        "Website type: " + (type || "Not specified"),
+        "Requirements: " + (requirements || "I would like to discuss my requirements."),
+        "My WhatsApp number: " + (phone || "Not provided")
+      ].join("\n");
+      openWhatsApp(message);
+    });
+    document.getElementById("year").textContent = new Date().getFullYear();
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    document.querySelectorAll(".reveal").forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
